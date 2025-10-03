@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* lets set the body background color */
+/* body{
+  @apply bg-[#050913] text-white
+} */
+
+/* lets set the list style to none  */
+li{
+  @apply list-none
+}
+
+/* the anchor tag needs no decoratuion */
+a{
+  @apply no-underline
+}
+
+/* lets create components */
